@@ -1,460 +1,77 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Niranjan Desai — Finance &amp; Analytics</title>
-<meta name="description" content="Niranjan Desai — MBA Finance, equity research background. Thirteen interactive tools across finance, strategy simulation, and career prep — multi-asset portfolio construction, deal valuation (DCF, LBO, M&amp;A), an automated DCF modeling API, a RAG-based equity research copilot, independent model validation, portfolio risk dashboards, and market simulators." />
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='18' fill='%2305070b'/%3E%3Cpath d='M20 70 L40 40 L55 55 L80 25' stroke='%2300f0ff' stroke-width='8' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
-<link rel="stylesheet" href="assets/css/style.css" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Niranjan Desai | Finance portfolio</title>
+<meta name="description" content="I'm Niranjan Desai, an MBA Finance student with a background in equity research. Explore my portfolio models, valuation tools and business simulations.">
+<link rel="stylesheet" href="assets/css/style.css">
+<script defer src="assets/js/main.js"></script>
 </head>
 <body>
-<a class="skip-link" href="#main-content">Skip to main content</a>
-
-<header class="app-header">
-  <div class="brand">
-    <span class="dot" aria-hidden="true"></span>
-    <h1>Niranjan Desai</h1>
-  </div>
-  <span class="header-clock" id="clock">--:--:--</span>
-</header>
-
+<a class="skip" href="#main-content">Skip to content</a>
+<header><nav>
+<a href="#" class="logo" aria-label="Niranjan Desai home">ND<span>.</span></a>
+<a href="#featured">Selected work</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+<a class="github" href="https://github.com/Nnd1106">GitHub <svg class="out" aria-hidden="true" viewBox="0 0 16 16"><path d="M3 13 13 3M4 3h9v9"/></svg></a>
+</nav></header>
 <main id="main-content">
-
-  <section class="hero">
-    <p class="eyebrow">Finance &amp; Analytics</p>
-    <h2>Niranjan Desai</h2>
-    <p class="tagline">MBA Finance · Equity Research</p>
-    <p class="bio">
-      MBA in Finance with a background in equity research at a leading credit rating and
-      research institution. I build interactive analytics tools that combine markets and
-      business domain expertise with hands-on software development — a thirteen-tool portfolio
-      spanning portfolio construction, deal valuation, model validation, risk, strategy simulation, and career-prep.
-    </p>
-
-    <div class="hero-stats">
-      <div class="stat">
-        <span class="stat-value">13</span>
-        <span class="stat-label">Live Tools</span>
-      </div>
-      <span class="stat-divider" aria-hidden="true"></span>
-      <div class="stat">
-        <span class="stat-value">3</span>
-        <span class="stat-label">Focus Areas</span>
-      </div>
-      <span class="stat-divider" aria-hidden="true"></span>
-      <div class="stat">
-        <span class="stat-value">100%</span>
-        <span class="stat-label">Client-Side</span>
-      </div>
-    </div>
-
-    <div class="hero-links">
-      <a class="btn primary" href="#projects">View projects</a>
-      <a class="btn" href="https://github.com/Nnd1106" target="_blank" rel="noopener">GitHub</a>
-      <a class="btn" href="mailto:mr.niranjandesai@gmail.com">Email</a>
-    </div>
-
-    <div class="category-pills">
-      <a class="pill pill-finance" href="#finance">Finance &amp; Valuation</a>
-      <a class="pill pill-strategy" href="#strategy">Strategy &amp; Simulation</a>
-      <a class="pill pill-career" href="#career">Career Tools</a>
-    </div>
-  </section>
-
-  <section class="section" id="projects">
-    <h2 class="section-title">Projects</h2>
-
-    <div class="category-group cat-finance" id="finance">
-      <h3 class="category-heading">
-        <span class="cat-dot" aria-hidden="true"></span>
-        Finance &amp; Valuation
-        <span class="category-count">09</span>
-      </h3>
-      <div class="project-grid">
-
-        <article class="project-card">
-          <div class="project-kicker">Automated Modeling &middot; Real Backend</div>
-          <h3>Financial Model Lab</h3>
-          <p>
-            Enter any public ticker and a private Python backend (FastAPI, not
-            client-side code) pulls real financial statements, builds a 2-stage DCF
-            with bull/base/bear scenarios, computes key ratios, and scores recent
-            news sentiment. Supports bringing your own FinancialModelingPrep.com key,
-            which is used once and never stored. The modeling logic lives in a
-            separate private repository &mdash; this is the one tool here with an
-            actual server behind it, not just a browser-side calculator.
-          </p>
-          <div class="tag-row">
-            <span class="tag">FastAPI</span>
-            <span class="tag">DCF Engine</span>
-            <span class="tag">News Sentiment</span>
-            <span class="tag">Private Backend</span>
-            <span class="tag">Rate Limited + CORS Locked</span>
-          </div>
-          <div class="card-footer">
-            <a class="btn primary" href="https://nnd1106.github.io/financial-model-lab/" target="_blank" rel="noopener">Open the lab &rarr;</a>
-            <span class="live-badge">LIVE · REAL BACKEND</span>
-          </div>
-        </article>
-
-        <article class="project-card">
-          <div class="project-kicker">RAG Assistant &middot; Financial Modeling &middot; Sentiment Analysis</div>
-          <h3>Equity Research Copilot</h3>
-          <p>
-            Enter any NSE/BSE-listed company and the tool fetches its actual annual report,
-            extracts the financial tables with a lightweight open-source table-detection model,
-            scans for red flags, runs a FinBERT/ModernBERT sentiment ensemble over the MD&amp;A,
-            and answers questions with a small local LLM over the report text (RAG) &mdash; or, in
-            Financial Model mode, builds a full linked 3-statement model with a DCF, comps,
-            sensitivity analysis, and a 10-chart dashboard. The pipeline needs more RAM than any
-            free host offers, so it runs on GitHub Actions' free infrastructure instead of a
-            hosted server; a small trigger API dispatches and tracks each run so you can watch
-            progress and download results straight from the browser.
-          </p>
-          <div class="tag-row">
-            <span class="tag">RAG Pipeline</span>
-            <span class="tag">Local LLM</span>
-            <span class="tag">Table Extraction</span>
-            <span class="tag">Sentiment Ensemble</span>
-            <span class="tag">3-Statement Model + DCF</span>
-            <span class="tag">GitHub Actions Backend</span>
-          </div>
-          <div class="card-footer">
-            <a class="btn primary" href="https://nnd1106.github.io/equity-research-copilot-ui/" target="_blank" rel="noopener">Run an analysis &rarr;</a>
-            <span class="live-badge">LIVE · GITHUB ACTIONS</span>
-          </div>
-        </article>
-
-        <article class="project-card featured flagship">
-          <div class="featured-main">
-            <div class="flagship-top">
-              <div class="project-kicker">Wealth Management · Portfolio Construction</div>
-              <span class="flagship-badge">★ Flagship Project</span>
-            </div>
-            <h3>Portfolio Construction Lab</h3>
-            <p>
-              An end-to-end multi-asset wealth platform for an Indian investor, built on real market
-              data: profile the client, inspect the live asset universe, build the N-asset efficient
-              frontier and Capital Allocation Line, stress the portfolio with backtested VaR/CVaR and
-              historical crises, attribute performance with Brinson analysis, test rebalancing bands,
-              and run goals-based Monte Carlo — refreshed every weekday evening by a keyless Python pipeline.
-            </p>
-            <ol class="flagship-flow" aria-label="Platform workflow">
-              <li>Client Profile</li>
-              <li>Market Data</li>
-              <li>Allocation</li>
-              <li>Risk &amp; Stress</li>
-              <li>Performance</li>
-              <li>Rebalancing</li>
-              <li>Goals</li>
-            </ol>
-            <div class="tag-row">
-              <span class="tag">Efficient Frontier + CAL</span>
-              <span class="tag">VaR / CVaR · Kupiec</span>
-              <span class="tag">Brinson Attribution</span>
-              <span class="tag">Monte Carlo</span>
-              <span class="tag">Python + GitHub Actions</span>
-            </div>
-          </div>
-          <div class="featured-cta flagship-side">
-            <svg class="flagship-viz" viewBox="0 0 220 120" role="img" aria-label="Illustration of an efficient frontier with the capital allocation line">
-              <defs>
-                <linearGradient id="fl-front" x1="0" y1="0" x2="1" y2="0">
-                  <stop offset="0" stop-color="#00f0ff"/><stop offset="1" stop-color="#8b7bff"/>
-                </linearGradient>
-              </defs>
-              <line x1="14" y1="108" x2="214" y2="108" stroke="rgba(255,255,255,0.12)"/>
-              <line x1="14" y1="108" x2="14" y2="8" stroke="rgba(255,255,255,0.12)"/>
-              <path d="M83.6 93.7 L79.6 91.6 L75.9 89.5 L72.4 87.4 L69.1 85.3 L66.2 83.2 L63.7 81.1 L61.6 79.0 L60.0 76.9 L59.0 74.8 L58.6 72.7 L58.8 70.5 L59.6 68.4 L61.0 66.3 L62.9 64.2 L65.3 62.1 L68.0 60.0 L71.2 57.9 L74.6 55.8 L78.3 53.7 L82.2 51.6 L86.2 49.5 L90.5 47.4 L94.8 45.3 L99.2 43.2 L103.7 41.1 L108.3 39.0 L113.0 36.8 L117.7 34.7 L122.5 32.6 L127.3 30.5 L132.1 28.4 L137.0 26.3 L141.9 24.2 L146.9 22.1 L151.8 20.0 L156.8 17.9 L161.8 15.8 L166.8 13.7 L171.9 11.6" fill="none" stroke="url(#fl-front)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-              <line x1="14" y1="85.1" x2="170.2" y2="8" stroke="#ff2ec4" stroke-width="1.5" stroke-dasharray="5 4" opacity="0.85"/>
-              <circle cx="14" cy="85.1" r="3.5" fill="#6b7a8f"/>
-              <circle cx="58.5" cy="72.3" r="3.5" fill="#9fb0c3"/>
-              <rect x="86" y="43.3" width="8.4" height="8.4" transform="rotate(45 90.2 47.5)" fill="#8b7bff" stroke="#0b0e15" stroke-width="1.5"/>
-              <text x="98" y="58" fill="#9fb0c3" font-size="9" font-family="monospace">ORP</text>
-              <text x="66" y="76" fill="#6b7a8f" font-size="9" font-family="monospace">MVP</text>
-              <text x="19" y="99" fill="#6b7a8f" font-size="9" font-family="monospace">rf</text>
-            </svg>
-            <div class="flagship-stats">
-              <div><span>7</span>modules</div>
-              <div><span>5</span>asset sleeves</div>
-              <div><span>12</span>NSE stocks</div>
-              <div><span>6.7y</span>daily data</div>
-            </div>
-            <a class="btn primary" href="https://nnd1106.github.io/portfolio-construction-lab/" target="_blank" rel="noopener">Open platform →</a>
-            <span class="live-badge">LIVE · REAL DATA</span>
-          </div>
-        </article>
-
-        <article class="project-card">
-          <div class="project-kicker">Investment Banking · Valuation</div>
-          <h3>Valuation &amp; Deal Lab</h3>
-          <p>
-            A deal-team valuation platform on real data for 24 Indian large caps: a line-by-line
-            WACC build, a ten-year DCF with a reverse DCF that shows what today's price requires
-            you to believe, trading comps, an LBO with a full debt schedule, M&amp;A
-            accretion/dilution, and a football field. Every number comes from a tested engine —
-            125 tests against closed-form results — and the engine in your browser is checked
-            value for value against the Python engine, live on the page.
-          </p>
-          <div class="tag-row">
-            <span class="tag">DCF + Reverse DCF</span>
-            <span class="tag">LBO</span>
-            <span class="tag">M&amp;A Accretion</span>
-            <span class="tag">Football Field</span>
-            <span class="tag">Python + GitHub Actions</span>
-          </div>
-          <div class="card-footer">
-            <a class="btn primary" href="https://nnd1106.github.io/valuation-deal-lab/" target="_blank" rel="noopener">Open platform →</a>
-            <span class="live-badge">LIVE · REAL DATA</span>
-          </div>
-        </article>
-
-        <article class="project-card">
-          <div class="project-kicker">Model Validation · Forecast Ledger</div>
-          <h3>Verifiable Research Desk</h3>
-          <p>
-            Independent validation of the two platforms above, from their published data alone
-            and by different methods: the efficient frontier re-solved exactly instead of
-            iteratively, every DCF re-valued by economic profit, 55 checks in all. It also seals
-            daily risk forecasts and weekly valuation calls in a hash-chained ledger before the
-            outcomes exist, scores them when they arrive, and lets you verify the chain in your
-            own browser.
-          </p>
-          <div class="tag-row">
-            <span class="tag">Model Validation</span>
-            <span class="tag">VaR Backtesting</span>
-            <span class="tag">Kupiec · Christoffersen</span>
-            <span class="tag">Hash-Chained Ledger</span>
-            <span class="tag">Python + GitHub Actions</span>
-          </div>
-          <div class="card-footer">
-            <a class="btn primary" href="https://nnd1106.github.io/verifiable-research-desk/" target="_blank" rel="noopener">Open the desk →</a>
-            <span class="live-badge">LIVE · DAILY</span>
-          </div>
-        </article>
-
-        <article class="project-card">
-          <div class="project-kicker">Equity Valuation</div>
-          <h3>Valuation Command Center</h3>
-          <p>
-            A DCF and relative-valuation dashboard that works for any ticker — global or Indian,
-            not hardcoded to one company. A two-stage DCF with a WACC × terminal-growth
-            sensitivity heatmap, peer-based relative valuation with a P/E vs EV/EBITDA scatter,
-            a sell-side-style football field summarizing valuation ranges across methods, and
-            bull/base/bear scenario presets.
-          </p>
-          <div class="tag-row">
-            <span class="tag">DCF</span>
-            <span class="tag">Relative Valuation</span>
-            <span class="tag">Football Field</span>
-            <span class="tag">Chart.js</span>
-          </div>
-          <div class="card-footer">
-            <a class="btn primary" href="https://nnd1106.github.io/valuation-command-center/" target="_blank" rel="noopener">Open dashboard →</a>
-            <span class="live-badge">LIVE</span>
-          </div>
-        </article>
-
-        <article class="project-card">
-          <div class="project-kicker">Portfolio Risk</div>
-          <h3>Risk Command Center</h3>
-          <p>
-            An interactive portfolio risk management dashboard built around a sample Nifty 50
-            equity book: a VaR calculator (historical simulation + parametric methods, adjustable
-            confidence and horizon), a Monte Carlo simulator with 1,000+ simulated portfolio
-            paths, and stress-test scenarios for market crashes, rate shocks, and volatility
-            spikes — with an optional live NSE price overlay.
-          </p>
-          <div class="tag-row">
-            <span class="tag">VaR</span>
-            <span class="tag">Monte Carlo</span>
-            <span class="tag">Stress Testing</span>
-            <span class="tag">Chart.js</span>
-          </div>
-          <div class="card-footer">
-            <a class="btn primary" href="https://nnd1106.github.io/risk-command-center/" target="_blank" rel="noopener">Open dashboard →</a>
-            <span class="live-badge">LIVE</span>
-          </div>
-        </article>
-
-        <article class="project-card">
-          <div class="project-kicker">Equity Research</div>
-          <h3>Company Deep Dive</h3>
-          <p>
-            A live equity research report generator for any ticker — global or Indian, not
-            hardcoded. Type a symbol and watch a report build section by section: business
-            overview, financial trends, DCF and relative valuation with adjustable growth/WACC
-            assumptions, volatility and drawdown risk flags, and a rule-based analyst summary
-            that only ever references numbers computed elsewhere on the page — no fabricated
-            commentary.
-          </p>
-          <div class="tag-row">
-            <span class="tag">DCF</span>
-            <span class="tag">Financial Trends</span>
-            <span class="tag">Risk Flags</span>
-            <span class="tag">Rule-Based Narrative</span>
-          </div>
-          <div class="card-footer">
-            <a class="btn primary" href="https://nnd1106.github.io/company-deep-dive/" target="_blank" rel="noopener">Open report generator →</a>
-            <span class="live-badge">LIVE</span>
-          </div>
-        </article>
-
-        <article class="project-card">
-          <div class="project-kicker">Market Simulation</div>
-          <h3>Market Simulator</h3>
-          <p>
-            An interactive game: trade a portfolio through real historical market history —
-            the 2008 financial crisis, the 2020 COVID crash and recovery, or a calm 2017 bull
-            year — using real daily closing prices, not synthetic data. Buy, sell, and
-            rebalance as the scenario plays out, then get a results screen with your return
-            vs. the benchmark, Sharpe ratio, max drawdown, and a risk-personality read on how
-            you actually traded through the drawdown.
-          </p>
-          <div class="tag-row">
-            <span class="tag">Historical Data</span>
-            <span class="tag">Sharpe Ratio</span>
-            <span class="tag">Risk Personality</span>
-            <span class="tag">Chart.js</span>
-          </div>
-          <div class="card-footer">
-            <a class="btn primary" href="https://nnd1106.github.io/market-simulator/" target="_blank" rel="noopener">Play the game →</a>
-            <span class="live-badge">LIVE</span>
-          </div>
-        </article>
-
-      </div>
-    </div>
-
-    <div class="category-group cat-strategy" id="strategy">
-      <h3 class="category-heading">
-        <span class="cat-dot" aria-hidden="true"></span>
-        Strategy &amp; Simulation
-        <span class="category-count">03</span>
-      </h3>
-      <div class="project-grid">
-
-        <article class="project-card">
-          <div class="project-kicker">Strategy Simulation</div>
-          <h3>STRATLAB</h3>
-          <p>
-            A strategy-consulting simulator: pick an industry and a historical crisis — the 2008
-            financial crisis, a Strait of Hormuz closure, the 1929 Depression, a pandemic shock,
-            the 1973 oil embargo, or a trade war — get a briefing built from PESTEL, Porter's
-            Five Forces, and SWOT, then run four rounds of cross-functional decisions across
-            Marketing, Operations, HR, and Finance. A live radar/trend scorecard and a
-            procedurally generated situation-report ticker track what your choices actually did,
-            and a closing debrief reads your pattern against the BCG growth-share matrix.
-          </p>
-          <div class="tag-row">
-            <span class="tag">PESTEL</span>
-            <span class="tag">Porter's Five Forces</span>
-            <span class="tag">SWOT / BCG</span>
-            <span class="tag">Chart.js</span>
-          </div>
-          <div class="card-footer">
-            <a class="btn primary" href="https://nnd1106.github.io/strat-lab/" target="_blank" rel="noopener">Enter the war room →</a>
-            <span class="live-badge">LIVE</span>
-          </div>
-        </article>
-
-        <article class="project-card">
-          <div class="project-kicker">Business Simulation</div>
-          <h3>Build Your Own Company</h3>
-          <p>
-            A business simulation game: start with ₹50 lakh, pick an industry — SaaS, Fintech,
-            Manufacturing, Restaurant, or Retail — and run the company for 5–10 years through
-            pricing, hiring, marketing, debt, capex, and expansion decisions. Every choice flows
-            through a real income statement, cash flow statement, and balance sheet, with
-            weighted random events and a final valuation (EV/EBITDA + DCF) with the math shown,
-            not just a number.
-          </p>
-          <div class="tag-row">
-            <span class="tag">Financial Modeling</span>
-            <span class="tag">5 Industries</span>
-            <span class="tag">EV/EBITDA + DCF</span>
-            <span class="tag">Chart.js</span>
-          </div>
-          <div class="card-footer">
-            <a class="btn primary" href="https://nnd1106.github.io/build-your-company/" target="_blank" rel="noopener">Build a company →</a>
-            <span class="live-badge">LIVE</span>
-          </div>
-        </article>
-
-        <article class="project-card">
-          <div class="project-kicker">Strategy Simulation</div>
-          <h3>M&amp;A War Room</h3>
-          <p>
-            A strategy game about mergers and acquisitions: nine deal files, each a different
-            kind of deal played from a different seat at the table — a friendly tuck-in, a
-            banker-run auction, a hostile takeover, a takeover defence, a leveraged buyout, a
-            merger of equals, a cross-border deal, an activist break-up, and a distressed bid.
-            Hidden information is drawn fresh each game, walking away can be the winning move,
-            and a debrief grades your play on five dimensions against a coach who played the
-            same seed.
-          </p>
-          <div class="tag-row">
-            <span class="tag">9 Deal Files</span>
-            <span class="tag">Rule-Based Opponents</span>
-            <span class="tag">LBO / M&amp;A Math</span>
-            <span class="tag">Vanilla JS</span>
-          </div>
-          <div class="card-footer">
-            <a class="btn primary" href="https://nnd1106.github.io/mna-war-room/" target="_blank" rel="noopener">Open the deal files →</a>
-            <span class="live-badge">LIVE</span>
-          </div>
-        </article>
-
-      </div>
-    </div>
-
-    <div class="category-group cat-career" id="career">
-      <h3 class="category-heading">
-        <span class="cat-dot" aria-hidden="true"></span>
-        Career Tools
-        <span class="category-count">01</span>
-      </h3>
-      <div class="project-grid single">
-
-        <article class="project-card">
-          <div class="project-kicker">Interview Prep</div>
-          <h3>Interview Command Center</h3>
-          <p>
-            An adaptive mock interview simulator for any finance-adjacent role — not a fixed
-            list. Type in what you're preparing for and run a live 3-round interview (technical
-            foundations, applied/case, HR behavioral) with AI-generated questions tailored to
-            that exact role, adaptive follow-ups that dig into what you actually said, and
-            structured feedback. Nothing is ever saved — no resume upload, no server, no
-            database, session data lives only in the browser tab.
-          </p>
-          <div class="tag-row">
-            <span class="tag">Adaptive Follow-Ups</span>
-            <span class="tag">Structured Feedback</span>
-            <span class="tag">Gemini API</span>
-            <span class="tag">Zero Data Storage</span>
-          </div>
-          <div class="card-footer">
-            <a class="btn primary" href="https://nnd1106.github.io/interview-command-center/" target="_blank" rel="noopener">Start mock interview →</a>
-            <span class="live-badge">LIVE</span>
-          </div>
-        </article>
-
-      </div>
-    </div>
-
-  </section>
-
+<section class="intro">
+<div>
+<div class="label">MBA Finance student</div>
+<h1>Niranjan Desai<span>.</span></h1>
+<p>My background is in equity research. I build tools that let you change an assumption and see what it does to a company’s value or a portfolio’s risk.</p>
+<div class="actions"><a class="primary" href="#featured">Explore my work <b>↓</b></a><a href="mailto:mr.niranjandesai@gmail.com">Get in touch <svg class="out" aria-hidden="true" viewBox="0 0 16 16"><path d="M3 13 13 3M4 3h9v9"/></svg></a></div>
+</div>
+<img src="assets/mumbai.png" width="1536" height="1024" alt="An illustrated view of Mumbai’s stock exchange from a café table">
+</section>
+<section id="featured">
+<div class="row"><h2>Selected work</h2><a href="#projects">All 13 projects ↓</a></div>
+<div class="features">
+<a href="/portfolio-construction-lab/">
+<div class="label"><svg viewBox="0 0 32 32"><path d="M14 3a13 13 0 1 0 15 15H14Z"/><path d="M18 2v12h12A13 13 0 0 0 18 2Z"/></svg>Portfolio management</div>
+<h3>Portfolio Construction Lab</h3>
+<p>Start with a sample client. Change their appetite for risk and see how the mix of assets shifts.</p>
+<strong>Build a portfolio <svg class="out" aria-hidden="true" viewBox="0 0 16 16"><path d="M3 13 13 3M4 3h9v9"/></svg></strong></a>
+<a href="/valuation-deal-lab/">
+<div class="label"><svg viewBox="0 0 32 32"><path d="M3 28h26M5 24v-8h5v8m4 0V10h5v14m4 0V4h5v20"/></svg>Corporate finance</div>
+<h3>Valuation &amp; Deal Lab</h3>
+<p>Pick an Indian company, estimate its value and test what a buyer could afford to pay.</p>
+<strong>Model a deal <svg class="out" aria-hidden="true" viewBox="0 0 16 16"><path d="M3 13 13 3M4 3h9v9"/></svg></strong></a>
+<a href="/verifiable-research-desk/">
+<div class="label"><svg viewBox="0 0 32 32"><path d="M6 3h14l6 6v20H6ZM19 3v8h7M11 19l4 4 7-8"/></svg>Model validation</div>
+<h3>Verifiable Research Desk</h3>
+<p>Check the numbers from both labs against independent calculations. Follow past forecasts as results come in.</p>
+<strong>Review the checks <svg class="out" aria-hidden="true" viewBox="0 0 16 16"><path d="M3 13 13 3M4 3h9v9"/></svg></strong></a>
+</div>
+</section>
+<section id="projects">
+<h2>Project library</h2>
+<div id="filters" role="group" aria-label="Filter projects"></div>
+<div id="list">
+<section id="finance"><h3>Valuation &amp; research</h3>
+<a href="/valuation-deal-lab/"><div><h4>Valuation &amp; Deal Lab</h4><p>Compare discounted cash flow, peer multiples, buyouts and mergers for Indian companies.</p></div><small>Company data included</small><b aria-hidden="true"><svg class="out" aria-hidden="true" viewBox="0 0 16 16"><path d="M3 13 13 3M4 3h9v9"/></svg></b></a>
+<a href="/verifiable-research-desk/"><div><h4>Verifiable Research Desk</h4><p>Inspect independent model checks and compare recorded forecasts with actual outcomes.</p></div><small>Forecast ledger</small><b aria-hidden="true"><svg class="out" aria-hidden="true" viewBox="0 0 16 16"><path d="M3 13 13 3M4 3h9v9"/></svg></b></a>
+<a href="/valuation-command-center/"><div><h4>Valuation Command Center</h4><p>Change growth and discount rates to see how a valuation compares with peer multiples.</p></div><small>Manual inputs available</small><b aria-hidden="true"><svg class="out" aria-hidden="true" viewBox="0 0 16 16"><path d="M3 13 13 3M4 3h9v9"/></svg></b></a>
+<a href="/financial-model-lab/"><div><h4>Financial Model Lab</h4><p>Enter a ticker to generate three valuation scenarios and review news sentiment.</p></div><small>Uses a backend</small><b aria-hidden="true"><svg class="out" aria-hidden="true" viewBox="0 0 16 16"><path d="M3 13 13 3M4 3h9v9"/></svg></b></a>
+<a href="/equity-research-copilot-ui/"><div><h4>Equity Research Copilot</h4><p>Ask questions about Indian annual reports or compare companies across years.</p></div><small>Runs on GitHub Actions</small><b aria-hidden="true"><svg class="out" aria-hidden="true" viewBox="0 0 16 16"><path d="M3 13 13 3M4 3h9v9"/></svg></b></a>
+<a href="/company-deep-dive/"><div><h4>Company Deep Dive</h4><p>Generate a research report with financial statements, valuation and risk measures.</p></div><small>Alpha Vantage key required</small><b aria-hidden="true"><svg class="out" aria-hidden="true" viewBox="0 0 16 16"><path d="M3 13 13 3M4 3h9v9"/></svg></b></a>
+</section>
+<section id="risk"><h3>Portfolio &amp; risk</h3>
+<a href="/portfolio-construction-lab/"><div><h4>Portfolio Construction Lab</h4><p>Match an asset allocation to a client, stress test it and prepare a proposal.</p></div><small>Sample client included</small><b aria-hidden="true"><svg class="out" aria-hidden="true" viewBox="0 0 16 16"><path d="M3 13 13 3M4 3h9v9"/></svg></b></a>
+<a href="/risk-command-center/"><div><h4>Risk Command Center</h4><p>Estimate potential losses with value at risk, Monte Carlo simulations and stress tests.</p></div><small>Sample portfolio included</small><b aria-hidden="true"><svg class="out" aria-hidden="true" viewBox="0 0 16 16"><path d="M3 13 13 3M4 3h9v9"/></svg></b></a>
+</section>
+<section id="strategy"><h3>Simulations</h3>
+<a href="/market-simulator/"><div><h4>Market Simulator</h4><p>Trade through historical market events and see how your decisions play out.</p></div><small>Historical prices</small><b aria-hidden="true"><svg class="out" aria-hidden="true" viewBox="0 0 16 16"><path d="M3 13 13 3M4 3h9v9"/></svg></b></a>
+<a href="/mna-war-room/"><div><h4>M&amp;A War Room</h4><p>Negotiate a purchase, bid in an auction or defend a company against a takeover.</p></div><small>9 deal files</small><b aria-hidden="true"><svg class="out" aria-hidden="true" viewBox="0 0 16 16"><path d="M3 13 13 3M4 3h9v9"/></svg></b></a>
+<a href="/build-your-company/"><div><h4>Build Your Own Company</h4><p>Start with ₹50 lakh and make decisions about hiring, pricing and expansion each year.</p></div><small>5 industries</small><b aria-hidden="true"><svg class="out" aria-hidden="true" viewBox="0 0 16 16"><path d="M3 13 13 3M4 3h9v9"/></svg></b></a>
+<a href="/strat-lab/"><div><h4>STRATLAB</h4><p>Respond to a business crisis over four rounds and see the impact of each decision.</p></div><small>6 scenarios</small><b aria-hidden="true"><svg class="out" aria-hidden="true" viewBox="0 0 16 16"><path d="M3 13 13 3M4 3h9v9"/></svg></b></a>
+</section>
+<section id="career"><h3>Interview prep</h3>
+<a href="/interview-command-center/"><div><h4>Interview Command Center</h4><p>Practice questions for a finance role. Choose self assessment or adaptive feedback with a Gemini key.</p></div><small>Quick Practice needs no key</small><b aria-hidden="true"><svg class="out" aria-hidden="true" viewBox="0 0 16 16"><path d="M3 13 13 3M4 3h9v9"/></svg></b></a>
+</section>
+</div></section>
 </main>
-
-<footer class="footer-note">
-  <span>&copy; 2026 Niranjan Desai. Built with vanilla HTML/CSS/JS + Chart.js. Financial Model Lab runs a private Python (FastAPI) backend; Equity Research Copilot runs its AI pipeline on GitHub Actions.</span>
-  <span class="footer-links">
-    <a href="https://github.com/Nnd1106" target="_blank" rel="noopener">GitHub</a>
-    <a href="mailto:mr.niranjandesai@gmail.com">Email</a>
-  </span>
-</footer>
-
-<script src="assets/js/main.js"></script>
-</body>
-</html>
+<footer id="contact"><div><h2>Get in touch</h2><p>If you’d like to talk about the models or my work in finance, I’d love to hear from you.</p>
+<a href="mailto:mr.niranjandesai@gmail.com">mr.niranjandesai@gmail.com <svg class="out" aria-hidden="true" viewBox="0 0 16 16"><path d="M3 13 13 3M4 3h9v9"/></svg></a> <a href="https://github.com/Nnd1106">GitHub <svg class="out" aria-hidden="true" viewBox="0 0 16 16"><path d="M3 13 13 3M4 3h9v9"/></svg></a></div></footer>
+</body></html>

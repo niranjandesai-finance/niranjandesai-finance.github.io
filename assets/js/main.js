@@ -1,14 +1,18 @@
-/* ---------------------------------------------------------------------
- * main.js — purely decorative: a live clock in the header, matching the
- * finance-terminal motif used across the linked projects.
- * ------------------------------------------------------------------- */
-(function () {
-  'use strict';
-  const el = document.getElementById('clock');
-  if (!el) return;
-  function tick() {
-    el.textContent = new Date().toLocaleTimeString('en-US', { hour12: false });
-  }
-  tick();
-  setInterval(tick, 1000);
-})();
+const groups = [...document.querySelectorAll('#list section')];
+const filters = document.querySelector('#filters');
+const choices = [null, ...groups];
+function select(group) {
+  groups.forEach(item => item.hidden = !!group && item !== group);
+  choices.forEach((item, i) => filters.children[i].setAttribute('aria-pressed', item === group));
+}
+choices.forEach(group => {
+  const button = document.createElement('button');
+  button.textContent = group ? group.querySelector('h3').textContent : 'All projects';
+  button.onclick = () => select(group);
+  filters.append(button);
+});
+select(null);
+window.addEventListener('hashchange', () => {
+  select(null);
+  document.getElementById(location.hash.slice(1))?.scrollIntoView();
+});
