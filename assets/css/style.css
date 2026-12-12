@@ -167,3 +167,26 @@ figcaption{font-size:14px;color:#615f56;margin-top:10px}
 }
 .grid:has(details[open]){align-items:start}
 @media(min-width:801px){.project h2{font-size:26px}}
+
+/* Walkthrough collection */
+.stories{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px 22px}
+.stories .study{display:flex;flex-direction:column;align-items:stretch;gap:0;background:#fffdf8;border:1px solid var(--rule);padding:0;border-radius:14px;overflow:hidden}
+.stories .study:hover{border-color:var(--green)}
+.stories img{width:100%;height:auto;border:none;border-radius:0;border-bottom:1px solid var(--rule)}
+.stories .study>div{display:flex;flex:1;flex-direction:column;padding:23px}
+.stories .label{letter-spacing:.09em}
+.stories h2{font-size:27px;line-height:1.14}
+.stories p{font-size:16px;margin-bottom:23px}
+.stories strong{margin-top:auto}
+.next{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:6px;border-top:1px solid var(--rule);margin-top:40px;padding:22px 0 0}
+.next b{font:500 23px 'Source Serif',serif}
+@media(max-width:1080px){.stories{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:720px){.stories{grid-template-columns:1fr;gap:22px}}
+@media(max-width:600px){
+ .destinations{display:grid;grid-template-columns:1fr 1fr;gap:0 10px}
+ .destinations a{text-align:center;padding:10px 0;font-size:14px}
+ .destinations a:nth-child(1),.destinations a:nth-child(3){grid-column:1}
+ .destinations a:nth-child(even){grid-column:2}
+ .reading .actions a.primary{max-width:100%;overflow-wrap:anywhere}
+ .reading .out{flex-shrink:0}
+}

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>What happens beyond the loss cutoff? | Niranjan Desai</title>
+<meta name="description" content="A risk report gives you a loss threshold at 95% confidence. How large are the losses on the days that cross it?">
+<link rel="stylesheet" href="/assets/css/style.css">
+<script defer src="/assets/js/main.js"></script>
+</head>
+<body>
+<a class="skip" href="#main-content">Skip to content</a>
+<header><nav aria-label="Main">
+<a href="/" class="logo" aria-label="Niranjan Desai home">ND<span>.</span></a>
+<div class="destinations"><a href="/">Home</a>
+<a href="/projects/">Projects</a>
+<a href="/behind-the-models/" aria-current="page">Behind the Models</a>
+<a href="/about/">About &amp; Résumé</a>
+</div>
+<a class="github" href="https://github.com/Nnd1106">GitHub <svg class="out" aria-hidden="true" viewBox="0 0 16 16"><path d="M3 13 13 3M4 3h9v9"/></svg></a>
+</nav></header>
+<main id="main-content">
+<article class="reading">
+<a href="/behind-the-models/">← Behind the Models</a>
+<div class="lead"><div class="label">Risk Command Center</div><h1>What happens beyond the loss cutoff?</h1><p>A risk report gives you a loss threshold at 95% confidence. How large are the losses on the days that cross it?</p></div>
+<h2>What I built</h2><p>I built a dashboard for a sample portfolio of six Indian equities. One calculation reads a percentile from simulated returns. Another estimates it using a normal distribution. Expected shortfall averages losses beyond the cutoff.</p>
+<figure><a href="/assets/risk-command-center.png"><img src="/assets/risk-command-center.png" width="1380" height="860" alt="Historical and parametric VaR markers at 99% confidence"></a><figcaption>Historical and parametric VaR markers at 99% confidence. This example shows a saved snapshot.</figcaption></figure>
+<h2>Try it yourself</h2><p>Keep the time horizon at one trading day. Read the historical value at risk (VaR) and expected shortfall at 95%, then move confidence to 99%. Watch where the two VaR markers sit on the histogram.</p>
+<h2>What to look for</h2><p>At 99%, fewer observations determine the estimate. A single severe day can carry more weight in that smaller group. If the two methods disagree, look at the shape of the loss tail before deciding which assumptions seem plausible.</p>
+<h2>Limitations</h2><p>The return history is simulated. A VaR threshold can be exceeded, and neither the sample nor the normal distribution captures every possible shock.</p>
+<div class="actions"><a class="primary" href="/risk-command-center/">Open Risk Command Center <svg class="out" aria-hidden="true" viewBox="0 0 16 16"><path d="M3 13 13 3M4 3h9v9"/></svg></a><a href="https://github.com/Nnd1106/risk-command-center">View source <svg class="out" aria-hidden="true" viewBox="0 0 16 16"><path d="M3 13 13 3M4 3h9v9"/></svg></a></div>
+<a class="next" href="/behind-the-models/financial-model-lab/">Next walkthrough <b>Financial Model Lab →</b></a>
+</article>
+</main>
+<footer><div><strong>Niranjan Desai</strong><a href="mailto:mr.niranjandesai@gmail.com">Email me <svg class="out" aria-hidden="true" viewBox="0 0 16 16"><path d="M3 13 13 3M4 3h9v9"/></svg></a><a href="https://github.com/Nnd1106">GitHub <svg class="out" aria-hidden="true" viewBox="0 0 16 16"><path d="M3 13 13 3M4 3h9v9"/></svg></a></div></footer>
+</body>
+</html>

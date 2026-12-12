@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How sensitive is a DCF to the discount rate? | Niranjan Desai</title>
+<meta name="description" content="Two analysts can agree on the cash flows and still disagree on value. How much of that gap can come from the cost of capital?">
+<link rel="stylesheet" href="/assets/css/style.css">
+<script defer src="/assets/js/main.js"></script>
+</head>
+<body>
+<a class="skip" href="#main-content">Skip to content</a>
+<header><nav aria-label="Main">
+<a href="/" class="logo" aria-label="Niranjan Desai home">ND<span>.</span></a>
+<div class="destinations"><a href="/">Home</a>
+<a href="/projects/">Projects</a>
+<a href="/behind-the-models/" aria-current="page">Behind the Models</a>
+<a href="/about/">About &amp; Résumé</a>
+</div>
+<a class="github" href="https://github.com/Nnd1106">GitHub <svg class="out" aria-hidden="true" viewBox="0 0 16 16"><path d="M3 13 13 3M4 3h9v9"/></svg></a>
+</nav></header>
+<main id="main-content">
+<article class="reading">
+<a href="/behind-the-models/">← Behind the Models</a>
+<div class="lead"><div class="label">Valuation Command Center</div><h1>How sensitive is a DCF to the discount rate?</h1><p>Two analysts can agree on the cash flows and still disagree on value. How much of that gap can come from the cost of capital?</p></div>
+<h2>What I built</h2><p>I built a five year cash flow forecast with growth fading towards a terminal rate. A sensitivity table pairs different discount rates with different terminal growth rates. The other views let you enter peers and compare valuation ranges.</p>
+<figure><a href="/assets/valuation-command-center.png"><img src="/assets/valuation-command-center.png" width="1366" height="860" alt="Projected cash flows and the sensitivity table in the manual example"></a><figcaption>Projected cash flows and the sensitivity table in the manual example. This example shows a saved snapshot.</figcaption></figure>
+<h2>Try it yourself</h2><p>Keep the manual example and record the value per share at a 10% weighted average cost of capital (WACC). Move WACC to 12% without changing the other inputs. Compare the two estimates, then follow a single column of the sensitivity table.</p>
+<h2>What to look for</h2><p>A higher discount rate reduces the present value of future cash flows. The terminal value is especially sensitive because its denominator includes the difference between WACC and terminal growth. Look for the cells where that gap is narrowest.</p>
+<h2>Limitations</h2><p>The example uses manual inputs and a simplified conversion from operating profit to free cash flow. The terminal growth formula requires a discount rate above the growth rate.</p>
+<div class="actions"><a class="primary" href="/valuation-command-center/">Open Valuation Command Center <svg class="out" aria-hidden="true" viewBox="0 0 16 16"><path d="M3 13 13 3M4 3h9v9"/></svg></a><a href="https://github.com/Nnd1106/valuation-command-center">View source <svg class="out" aria-hidden="true" viewBox="0 0 16 16"><path d="M3 13 13 3M4 3h9v9"/></svg></a></div>
+<a class="next" href="/behind-the-models/risk-command-center/">Next walkthrough <b>Risk Command Center →</b></a>
+</article>
+</main>
+<footer><div><strong>Niranjan Desai</strong><a href="mailto:mr.niranjandesai@gmail.com">Email me <svg class="out" aria-hidden="true" viewBox="0 0 16 16"><path d="M3 13 13 3M4 3h9v9"/></svg></a><a href="https://github.com/Nnd1106">GitHub <svg class="out" aria-hidden="true" viewBox="0 0 16 16"><path d="M3 13 13 3M4 3h9v9"/></svg></a></div></footer>
+</body>
+</html>
