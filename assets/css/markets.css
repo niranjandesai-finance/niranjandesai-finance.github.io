@@ -11,7 +11,7 @@
 .mkt-section h2{font-size:clamp(26px,2.6vw,33px);margin-bottom:8px}
 .mkt-section>.mkt-intro{font-size:16px;max-width:68ch;margin-bottom:22px}
 
-.mkt-tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:14px;margin-bottom:8px}
+.mkt-tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-bottom:8px}
 .mkt-tile{border:1px solid var(--rule);border-radius:12px;padding:18px;background:linear-gradient(150deg,var(--tint,#f3f1e6),#fffdf8 85%)}
 .mkt-tile .mkt-label{font-size:11px;text-transform:uppercase;font-weight:750;letter-spacing:.08em;color:var(--rust);margin-bottom:8px}
 .mkt-tile .mkt-val{font:500 26px/1.1 'Source Serif',Georgia,serif;letter-spacing:-.03em}
@@ -46,8 +46,14 @@ table.mkt-table small{display:block;color:#6b6655;font-weight:400;font-size:12px
 .mkt-method p,.mkt-method li{font-size:14px;color:#555348;line-height:1.7}
 .mkt-method ul{padding-left:1.2em;margin:0 0 16px}
 
+@media(max-width:860px){
+ .mkt-tiles{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
 @media(max-width:720px){
  .mkt-section{padding:28px 0}
  table.mkt-table{font-size:13.5px}
  .mkt-callout{flex-direction:column;align-items:start}
+}
+@media(max-width:460px){
+ .mkt-tiles{grid-template-columns:1fr}
 }
