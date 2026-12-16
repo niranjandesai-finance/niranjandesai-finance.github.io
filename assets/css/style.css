@@ -196,6 +196,44 @@ figcaption{font-size:14px;color:#615f56;margin-top:10px}
 .hero h1{font-size:clamp(46px,6.1vw,83px);margin:12px 0 10px}
 .hero .role{font-size:clamp(19px,2.2vw,24px);color:var(--green);font:500 1em/1.2 'Source Serif',Georgia,serif;margin-bottom:8px}
 .hero p:not(.role):not(.label){font-size:clamp(16px,1.5vw,18px);max-width:52ch}
+.about-identity {
+  display: grid;
+  grid-template-columns: clamp(104px, 10vw, 138px) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(12px, 2.25vw, 27px);
+  margin-bottom: 15px;
+}
+
+.about-identity .about-headshot {
+  display: block;
+  width: 100%;
+  max-width: none;
+  height: auto;
+  aspect-ratio: 1;
+  border: 1px solid #c8bfae;
+  border-radius: 16px;
+  box-shadow: 0 4px 14px #40301814;
+  mix-blend-mode: normal;
+}
+
+.hero .about-identity h1 {
+  font-size: clamp(37px, 4.7vw, 69px);
+  line-height: 1.04;
+  margin: .15em 0 .23em;
+}
+
+.hero .about-identity .role { margin-bottom: 0; }
+
+@media (max-width: 760px) {
+  .about-identity { grid-template-columns: 82px minmax(0, 1fr); gap: 13px; }
+  .hero .about-identity h1 { font-size: clamp(31px, 7.5vw, 46px); }
+  .hero .about-identity .role { font-size: 16px; }
+}
+
+@media (max-width: 390px) {
+  .about-identity { grid-template-columns: 70px minmax(0, 1fr); }
+  .about-identity .about-headshot { border-radius: 12px; }
+}
 .brief{border:1px solid #c7d5c5;border-radius:14px;padding:clamp(18px,3vw,26px);background:linear-gradient(146deg,#e7efe6 10%,#fffdf8 100%)}
 .brief .label{color:var(--green)}
 .brief h2{font-size:clamp(24px,2.8vw,32px);margin:8px 0 6px}
