@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Markets | Niranjan Desai</title>
+<meta name="description" content="Indian and global markets, NSE sector rotation, and India vs. other economies — free, sourced data refreshed automatically, with every figure dated.">
+<link rel="stylesheet" href="/assets/css/style.css">
+<link rel="stylesheet" href="/assets/css/markets.css">
+<script defer src="/assets/js/main.js"></script>
+</head>
+<body>
+<a class="skip" href="#main-content">Skip to content</a>
+<header><nav aria-label="Main">
+<a href="/" class="logo" aria-label="Niranjan Desai home">ND<span>.</span></a>
+<div class="destinations"><a href="/">Home</a>
+<a href="/projects/">Projects</a>
+<a href="/markets/" aria-current="page">Markets</a>
+<a href="/behind-the-models/">Behind the Models</a>
+<a href="/about/">About &amp; Résumé</a>
+</div>
+<a class="github" href="https://github.com/niranjandesai-finance">GitHub <svg class="out" aria-hidden="true" viewBox="0 0 16 16"><path d="M3 13 13 3M4 3h9v9"/></svg></a>
+</nav></header>
+<main id="main-content">
+
+<div class="lead"><p class="label">Markets</p>
+<h1>Indian markets, sector rotation, and the world economy.</h1>
+<p>Free, sourced market data — Indian indices and rates, NSE sector performance and rotation, and India set against 13 other economies. Every figure is dated and never shown as live when it isn't. <strong>Education only, not investment advice.</strong> The deeper version of this — a searchable 100-stock screener, full yield curve, commodities, global indices and a news feed — lives in the <a href="https://niranjandesai-finance.github.io/portfolio-construction-lab/#markets">Portfolio Construction Lab</a>, which this page reads its data from.</p>
+</div>
+
+<nav class="switch" aria-label="Markets views"><a href="#markets" data-view="markets" aria-current="page">Markets</a><a href="#sectors" data-view="sectors">Sectors</a><a href="#economy" data-view="economy">Economy</a></nav>
+
+<div id="view-markets">
+  <section class="mkt-section" id="mkt-markets-body">
+    <h2>Headline markets</h2>
+    <p class="mkt-intro">Core NSE/BSE indices, USD/INR, the US 10-year yield, RBI's repo rate and 10-year G-sec yield, and Aswath Damodaran's India equity risk premium.</p>
+    <div class="mkt-tiles" id="mkt-markets-tiles"></div>
+    <p class="mkt-note" id="mkt-markets-note"></p>
+    <details class="mkt-method">
+      <summary>Sources &amp; freshness</summary>
+      <ul>
+        <li><strong>Indices &amp; FX</strong> — Yahoo Finance's public chart data, no account or key.</li>
+        <li><strong>RBI rates &amp; G-sec yields</strong> — RBI's official National Summary Data Page.</li>
+        <li><strong>India equity risk premium</strong> — Aswath Damodaran, NYU Stern.</li>
+      </ul>
+      <p>This page fetches the same JSON the Lab's own Markets tab reads, published alongside it on GitHub Pages — no separate pipeline, no key of any kind on this site. If a figure is marked <strong>stale</strong>, it's the pipeline's last successfully fetched value, not a live number.</p>
+    </details>
+  </section>
+</div>
+
+<div id="view-sectors" hidden>
+  <section class="mkt-section" id="mkt-sectors-body">
+    <h2>Sector performance &amp; rotation</h2>
+    <p class="mkt-intro">8 NSE sectors on trailing returns, relative strength vs. Nifty 50 (3 months, indexed to 100) and momentum — the same rotation-map logic used in the Lab, read here as a table and a 3-month-return chart.</p>
+    <div class="mkt-chartbox"><canvas id="mkt-sectors-chart" role="img" aria-label="Sector 3-month returns"></canvas></div>
+    <p class="mkt-note" id="mkt-sectors-note"></p>
+    <div class="mkt-table-wrap"><table class="mkt-table" id="mkt-sectors-table"></table></div>
+    <div class="mkt-callout">
+      <p><strong>Want the full picture?</strong> The Lab's Sectors tab adds an interactive rotation-quadrant chart and a fundamentals + technicals deep dive on 3 large caps per sector — growth, FCF, ROE, P/E, PEG, a disclosed WACC estimate, moving averages, RSI and MACD.</p>
+      <a class="primary" href="https://niranjandesai-finance.github.io/portfolio-construction-lab/#sectors">Open Sectors in the Lab ↗</a>
+    </div>
+  </section>
+</div>
+
+<div id="view-economy" hidden>
+  <section class="mkt-section" id="mkt-economy-body">
+    <h2>India vs. the world</h2>
+    <p class="mkt-intro">GDP growth, CPI inflation and unemployment for India plus 13 other economies — World Bank first, IMF World Economic Outlook only where World Bank has no observation for that country.</p>
+    <div class="mkt-tiles" id="mkt-economy-tiles"></div>
+    <p class="mkt-note" id="mkt-economy-note"></p>
+    <div class="mkt-chartbox"><canvas id="mkt-economy-chart" role="img" aria-label="GDP growth, India vs. major economies"></canvas></div>
+    <div class="mkt-table-wrap"><table class="mkt-table" id="mkt-economy-table"></table></div>
+    <div class="mkt-callout">
+      <p><strong>Want more?</strong> The Lab's Economy tab adds a central-bank policy-rate comparison, up to 20 years of history per indicator, a pick-up-to-4-countries chart and a 14-country heatmap.</p>
+      <a class="primary" href="https://niranjandesai-finance.github.io/portfolio-construction-lab/#economy">Open Economy in the Lab ↗</a>
+    </div>
+  </section>
+</div>
+
+</main>
+<footer><div><strong>Niranjan Desai</strong><a href="mailto:mr.niranjandesai@gmail.com">Email me <svg class="out" aria-hidden="true" viewBox="0 0 16 16"><path d="M3 13 13 3M4 3h9v9"/></svg></a><a href="https://github.com/niranjandesai-finance">GitHub <svg class="out" aria-hidden="true" viewBox="0 0 16 16"><path d="M3 13 13 3M4 3h9v9"/></svg></a></div></footer>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4"></script>
+<script src="/assets/js/markets-page.js"></script>
+<script>
+(function(){
+ var views={markets:document.getElementById('view-markets'),sectors:document.getElementById('view-sectors'),economy:document.getElementById('view-economy')};
+ var links=[].slice.call(document.querySelectorAll('[data-view]'));
+ function display(){
+  var view=location.hash.slice(1)||'markets';
+  if(!views[view])view='markets';
+  Object.keys(views).forEach(function(k){views[k].hidden=(k!==view)});
+  links.forEach(function(link){if(link.dataset.view===view)link.setAttribute('aria-current','page');else link.removeAttribute('aria-current')});
+ }
+ window.addEventListener('hashchange',display);display();
+})();
+</script>
+</body>
+</html>
